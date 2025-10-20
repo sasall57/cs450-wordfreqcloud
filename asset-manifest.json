@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/cs450-wordfreqcloud/static/css/main.56a6a87c.css",
+    "main.js": "/cs450-wordfreqcloud/static/js/main.be710f04.js",
+    "index.html": "/cs450-wordfreqcloud/index.html",
+    "main.56a6a87c.css.map": "/cs450-wordfreqcloud/static/css/main.56a6a87c.css.map",
+    "main.be710f04.js.map": "/cs450-wordfreqcloud/static/js/main.be710f04.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.56a6a87c.css",
+    "static/js/main.be710f04.js"
+  ]
+}
